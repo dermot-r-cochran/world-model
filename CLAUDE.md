@@ -48,8 +48,9 @@ Related: evidence is required, not decorative — claims can be evidence-require
 
 ## Which model does which work
 
-Dermot's direction, 2026-10-11: the account-wide split recorded in `star-rangers`' `CLAUDE.md`, applied here. Opus is the default. Fable is kept for narrative prose and image prompts and has no work in this repository.
+Dermot's direction, 2026-10-11: the account-wide split recorded in `star-rangers`' `CLAUDE.md`, applied here. Opus is the default. Fable is kept for narrative prose and image prompts and has no work in this repository, with one exception: a whole-repo next-improvement read.
 
+- **Fable: whole-repo next-improvement reads, under Opus review.** Fable may read the whole repository and propose its next improvement (the `next-improvement` question); Opus reviews the proposal before anything lands, and the read widens no one's write reservations, so the protected parts stay Opus's (Dermot, 29 November 2026, "All as recommended").
 - **Haiku: reading and trivial fixes.** Read-only searches and summarising a failing CI log. There is no linter here yet, so Haiku makes no code edits.
 - **Sonnet: code and tests.** Logic changes and new tests, including tests that raise the coverage ratchet. A test that merely passes is not necessarily one that checks the right thing, which is why this is not Haiku's.
 - **Opus: the protected parts.** ADRs 001 to 004 and `tests/regression/`. No model below Opus edits these, even where a gate would catch the mistake.
